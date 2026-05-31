@@ -1,0 +1,51 @@
+function UserInput({ userInput, onChange }) {
+    return (
+        <section>
+            <p>
+                <label>Initial Investment</label>
+                <input
+                type="number"
+                value={userInput.initialInvestment}
+                onChange={(e) =>
+                    onChange('initialInvestment', +e.target.value)
+                }
+                />
+            </p>
+
+            <p>
+                <label>Annual Investment</label>
+                <input
+                type="number"
+                value={userInput.annualInvestment}
+                onChange={(e) =>
+                    onChange('annualInvestment', +e.target.value)
+                }
+                />
+            </p>
+
+            <p>
+                <label>Expected Return (%)</label>
+                <input
+                type="number"
+                value={userInput.expectedReturn}
+                onChange={(e) =>
+                    onChange('expectedReturn', +e.target.value)
+                }
+                />
+            </p>
+
+            <p>
+                <label>Duration (Years)</label>
+                <input
+                type="number"
+                value={userInput.duration}
+                onChange={(e) =>
+                    onChange('duration', +e.target.value)
+                }
+                />
+            </p>
+        </section>
+  );
+}
+
+export default UserInput;
